@@ -1,0 +1,27 @@
+MISION LUNAR ARCADE — PROYECTO ANDROID PARA COMPILAR EN LA NUBE
+
+Este paquete incluye:
+- Juego HTML V13 dentro de la aplicación.
+- Proyecto Android WebView.
+- Iconos de la aplicación.
+- Workflow de GitHub Actions para generar el APK en la nube.
+
+PASOS DESDE EL TELÉFONO (sin computadora):
+
+1. Entra a https://github.com/ y crea una cuenta o inicia sesión.
+2. Crea un repositorio nuevo. Puedes llamarlo Mision-Lunar-Arcade.
+3. Extrae este ZIP con la app Mis Archivos de Samsung.
+4. Sube TODO el contenido extraído al repositorio, incluyendo la carpeta oculta .github.
+   En la página del repositorio puedes usar Add file > Upload files.
+5. Abre la pestaña Actions del repositorio.
+6. Selecciona "Build Mision Lunar APK".
+7. Pulsa "Run workflow" y confirma.
+8. Espera a que termine la compilación.
+9. Abre la ejecución completada y descarga el artefacto "Mision-Lunar-Arcade-APK".
+10. Extrae el ZIP descargado y abre app-debug.apk para instalarlo.
+
+IMPORTANTE:
+- GitHub Actions necesita que el workflow esté en .github/workflows/build-apk.yml.
+- El repositorio puede ser privado.
+- El APK generado es de depuración y Android puede pedir autorización para instalar desde el navegador/gestor de archivos.
+- El APK no está firmado para publicación en Google Play.
